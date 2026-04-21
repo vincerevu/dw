@@ -1,0 +1,379 @@
+[
+    {
+        "cube_name": "BanHang_KhachHang_MatHang_ThoiGian",
+        "fact_source": "Fact_BanHang",
+        "dimensions": [
+            "Dim_KhachHang",
+            "Dim_MatHang",
+            "Dim_ThoiGian"
+        ],
+        "measures": [
+            "SoLuong",
+            "TongTien"
+        ],
+        "levels": {
+            "Dim_KhachHang": [
+                "LoaiKH",
+                "TenKH"
+            ],
+            "Dim_MatHang": [
+                "MaMH"
+            ],
+            "Dim_ThoiGian": [
+                "Nam",
+                "Quy",
+                "Thang"
+            ]
+        },
+        "filters": [
+            "Nam",
+            "Quy",
+            "Thang",
+            "LoaiKH",
+            "TenKH",
+            "MaMH"
+        ],
+        "grain": "1 khách hàng - 1 mặt hàng - 1 tháng",
+        "description": "Khối bán hàng 3 chiều phân tích theo khách hàng, mặt hàng và thời gian"
+    },
+    {
+        "cube_name": "BanHang_KhachHang_ThoiGian",
+        "fact_source": "Fact_BanHang",
+        "dimensions": [
+            "Dim_KhachHang",
+            "Dim_ThoiGian"
+        ],
+        "measures": [
+            "SoLuong",
+            "TongTien"
+        ],
+        "levels": {
+            "Dim_KhachHang": [
+                "LoaiKH",
+                "TenKH"
+            ],
+            "Dim_ThoiGian": [
+                "Nam",
+                "Quy",
+                "Thang"
+            ]
+        },
+        "filters": [
+            "Nam",
+            "Quy",
+            "Thang",
+            "LoaiKH",
+            "TenKH"
+        ],
+        "grain": "1 khách hàng - 1 tháng",
+        "description": "Khối bán hàng theo khách hàng và thời gian"
+    },
+    {
+        "cube_name": "BanHang_MatHang_ThoiGian",
+        "fact_source": "Fact_BanHang",
+        "dimensions": [
+            "Dim_MatHang",
+            "Dim_ThoiGian"
+        ],
+        "measures": [
+            "SoLuong",
+            "TongTien"
+        ],
+        "levels": {
+            "Dim_MatHang": [
+                "MaMH"
+            ],
+            "Dim_ThoiGian": [
+                "Nam",
+                "Quy",
+                "Thang"
+            ]
+        },
+        "filters": [
+            "Nam",
+            "Quy",
+            "Thang",
+            "MaMH"
+        ],
+        "grain": "1 mặt hàng - 1 tháng",
+        "description": "Khối bán hàng theo mặt hàng và thời gian"
+    },
+    {
+        "cube_name": "BanHang_KhachHang_MatHang",
+        "fact_source": "Fact_BanHang",
+        "dimensions": [
+            "Dim_KhachHang",
+            "Dim_MatHang"
+        ],
+        "measures": [
+            "SoLuong",
+            "TongTien"
+        ],
+        "levels": {
+            "Dim_KhachHang": [
+                "LoaiKH",
+                "TenKH"
+            ],
+            "Dim_MatHang": [
+                "MaMH"
+            ]
+        },
+        "filters": [
+            "LoaiKH",
+            "TenKH",
+            "MaMH"
+        ],
+        "grain": "1 khách hàng - 1 mặt hàng",
+        "description": "Khối bán hàng theo khách hàng và mặt hàng"
+    },
+    {
+        "cube_name": "BanHang_KhachHang",
+        "fact_source": "Fact_BanHang",
+        "dimensions": [
+            "Dim_KhachHang"
+        ],
+        "measures": [
+            "SoLuong",
+            "TongTien"
+        ],
+        "levels": {
+            "Dim_KhachHang": [
+                "LoaiKH",
+                "TenKH"
+            ]
+        },
+        "filters": [
+            "LoaiKH",
+            "TenKH"
+        ],
+        "grain": "1 khách hàng",
+        "description": "Khối bán hàng theo khách hàng"
+    },
+    {
+        "cube_name": "BanHang_MatHang",
+        "fact_source": "Fact_BanHang",
+        "dimensions": [
+            "Dim_MatHang"
+        ],
+        "measures": [
+            "SoLuong",
+            "TongTien"
+        ],
+        "levels": {
+            "Dim_MatHang": [
+                "MaMH"
+            ]
+        },
+        "filters": [
+            "MaMH"
+        ],
+        "grain": "1 mặt hàng",
+        "description": "Khối bán hàng theo mặt hàng"
+    },
+    {
+        "cube_name": "BanHang_ThoiGian",
+        "fact_source": "Fact_BanHang",
+        "dimensions": [
+            "Dim_ThoiGian"
+        ],
+        "measures": [
+            "SoLuong",
+            "TongTien"
+        ],
+        "levels": {
+            "Dim_ThoiGian": [
+                "Nam",
+                "Quy",
+                "Thang"
+            ]
+        },
+        "filters": [
+            "Nam",
+            "Quy",
+            "Thang"
+        ],
+        "grain": "1 mốc thời gian",
+        "description": "Khối bán hàng theo thời gian"
+    },
+    {
+        "cube_name": "LuuTru_CuaHang_MatHang_ThoiGian",
+        "fact_source": "Fact_LuuTruHang",
+        "dimensions": [
+            "Dim_CuaHang",
+            "Dim_MatHang",
+            "Dim_ThoiGian"
+        ],
+        "measures": [
+            "SoLuongTrongKho"
+        ],
+        "levels": {
+            "Dim_CuaHang": [
+                "TenCH"
+            ],
+            "Dim_MatHang": [
+                "MaMH"
+            ],
+            "Dim_ThoiGian": [
+                "Nam",
+                "Quy",
+                "Thang"
+            ]
+        },
+        "filters": [
+            "Nam",
+            "Quy",
+            "Thang",
+            "MaCH",
+            "MaMH"
+        ],
+        "grain": "1 cửa hàng - 1 mặt hàng - 1 tháng",
+        "description": "Khối lưu trữ 3 chiều theo cửa hàng, mặt hàng và thời gian"
+    },
+    {
+        "cube_name": "LuuTru_CuaHang_ThoiGian",
+        "fact_source": "Fact_LuuTruHang",
+        "dimensions": [
+            "Dim_CuaHang",
+            "Dim_ThoiGian"
+        ],
+        "measures": [
+            "SoLuongTrongKho"
+        ],
+        "levels": {
+            "Dim_CuaHang": [
+                "TenCH"
+            ],
+            "Dim_ThoiGian": [
+                "Nam",
+                "Quy",
+                "Thang"
+            ]
+        },
+        "filters": [
+            "Nam",
+            "Quy",
+            "Thang",
+            "MaCH"
+        ],
+        "grain": "1 cửa hàng - 1 tháng",
+        "description": "Khối lưu trữ theo cửa hàng và thời gian"
+    },
+    {
+        "cube_name": "LuuTru_MatHang_ThoiGian",
+        "fact_source": "Fact_LuuTruHang",
+        "dimensions": [
+            "Dim_MatHang",
+            "Dim_ThoiGian"
+        ],
+        "measures": [
+            "SoLuongTrongKho"
+        ],
+        "levels": {
+            "Dim_MatHang": [
+                "MaMH"
+            ],
+            "Dim_ThoiGian": [
+                "Nam",
+                "Quy",
+                "Thang"
+            ]
+        },
+        "filters": [
+            "Nam",
+            "Quy",
+            "Thang",
+            "MaMH"
+        ],
+        "grain": "1 mặt hàng - 1 tháng",
+        "description": "Khối lưu trữ theo mặt hàng và thời gian"
+    },
+    {
+        "cube_name": "LuuTru_CuaHang_MatHang",
+        "fact_source": "Fact_LuuTruHang",
+        "dimensions": [
+            "Dim_CuaHang",
+            "Dim_MatHang"
+        ],
+        "measures": [
+            "SoLuongTrongKho"
+        ],
+        "levels": {
+            "Dim_CuaHang": [
+                "TenCH"
+            ],
+            "Dim_MatHang": [
+                "MaMH"
+            ]
+        },
+        "filters": [
+            "MaCH",
+            "MaMH"
+        ],
+        "grain": "1 cửa hàng - 1 mặt hàng",
+        "description": "Khối lưu trữ theo cửa hàng và mặt hàng"
+    },
+    {
+        "cube_name": "LuuTru_CuaHang",
+        "fact_source": "Fact_LuuTruHang",
+        "dimensions": [
+            "Dim_CuaHang"
+        ],
+        "measures": [
+            "SoLuongTrongKho"
+        ],
+        "levels": {
+            "Dim_CuaHang": [
+                "TenCH"
+            ]
+        },
+        "filters": [
+            "MaCH"
+        ],
+        "grain": "1 cửa hàng",
+        "description": "Khối lưu trữ theo cửa hàng"
+    },
+    {
+        "cube_name": "LuuTru_MatHang",
+        "fact_source": "Fact_LuuTruHang",
+        "dimensions": [
+            "Dim_MatHang"
+        ],
+        "measures": [
+            "SoLuongTrongKho"
+        ],
+        "levels": {
+            "Dim_MatHang": [
+                "MaMH"
+            ]
+        },
+        "filters": [
+            "MaMH"
+        ],
+        "grain": "1 mặt hàng",
+        "description": "Khối lưu trữ theo mặt hàng"
+    },
+    {
+        "cube_name": "LuuTru_ThoiGian",
+        "fact_source": "Fact_LuuTruHang",
+        "dimensions": [
+            "Dim_ThoiGian"
+        ],
+        "measures": [
+            "SoLuongTrongKho"
+        ],
+        "levels": {
+            "Dim_ThoiGian": [
+                "Nam",
+                "Quy",
+                "Thang"
+            ]
+        },
+        "filters": [
+            "Nam",
+            "Quy",
+            "Thang"
+        ],
+        "grain": "1 mốc thời gian",
+        "description": "Khối lưu trữ theo thời gian"
+    }
+]
